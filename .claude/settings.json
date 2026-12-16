@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"Current date/time (Asia/Bangkok): $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M %Z')\""
+          }
+        ]
+      }
+    ]
+  }
+}
